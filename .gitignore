@@ -43,3 +43,6 @@ qa/
 qa-live/
 audit/
 *.log
+
+.vercel
+.env*
