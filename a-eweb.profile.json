@@ -1,0 +1,62 @@
+{
+  "site": "theayurhub",
+  "originalUrl": "https://www.theayurhub.com",
+  "originalDomain": "theayurhub.com",
+  "siteType": "single-page",
+  "industry": "wellness-hub",
+  "fonts": {
+    "logoFont": "Montserrat",
+    "allowed": [
+      "Montserrat"
+    ],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": [
+      "#abb26b",
+      "#7a5a33"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#96 Japandi",
+    "supporting": [],
+    "layout": [
+      "#79 Kinetic Grid Design"
+    ],
+    "interaction": [
+      "3D image flip (hero tiles auto-flip, yoga flip cards, flip-swap on service select, scroll flip-in)",
+      "Ephyra canvas (pulsing 8-lobed jellyfish larvae)",
+      "#72 Scroll-Triggered Animation (no pins)"
+    ]
+  },
+  "notes": [
+    "Logo font approximated with Montserrat (original wordmark is Glacial Indifference, not web-licensed)."
+  ]
+}
